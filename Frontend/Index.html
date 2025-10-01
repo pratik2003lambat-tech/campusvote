@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Voting System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Campus Voting System</h1>
+  </header>
+
+  <section class="form-section">
+    <h2>Voter Registration</h2>
+    <form id="voterForm">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="studentId">Student ID:</label>
+      <input type="text" id="studentId" required>
+
+      <label for="booth">Select Booth Location:</label>
+      <select id="booth" required>
+        <option value="">--Select--</option>
+        <option value="Hall A">Hall A</option>
+        <option value="Hall B">Hall B</option>
+        <option value="Library">Library</option>
+      </select>
+
+      <label for="idProof">Upload ID Proof:</label>
+      <input type="file" id="idProof" required>
+
+      <button type="submit">Register</button>
+    </form>
+  </section>
+
+  <section class="vote-section">
+    <h2>Cast Your Vote</h2>
+    <form id="voteForm">
+      <label for="candidate">Choose Candidate:</label>
+      <select id="candidate" required>
+        <option value="">--Select--</option>
+        <option value="Candidate 1">Candidate 1</option>
+        <option value="Candidate 2">Candidate 2</option>
+        <option value="Candidate 3">Candidate 3</option>
+      </select>
+    <button type="submit">Vote</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Campus Voting System</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
